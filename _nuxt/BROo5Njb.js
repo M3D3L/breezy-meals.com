@@ -1,0 +1,1 @@
+function e(e){return e===`en`?`en`:`es`}function t(e,t,n){return e===`en`&&n?.trim()?n:t}var n={"/menu":`Menu`,"/menu-semanal":`Calendar`,"/promos":`Promotions`,"/membresia":`Membership`,"/tienda":`Store`,"/catering":`Catering`,"/inicio":`Staff`};function r(e,r){return t(e,r.label,n[r.to])}export{t as n,r,e as t};

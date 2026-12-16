@@ -1,0 +1,1 @@
+import{k as e,mt as t,v as n}from"./DVRkMeDb.js";import{t as r}from"./Hpp42ZCT.js";import{t as i}from"./C37-YF5w.js";var a=e({__name:`productos`,setup(e){return r({layout:`staff`,alias:`/store-items`}),(e,r)=>(t(),n(i,{dishes:`store`}))}});export{a as default};
